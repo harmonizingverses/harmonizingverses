@@ -7,5 +7,5 @@
 
 <img width="1199" height="767" alt="image" src="https://github.com/user-attachments/assets/a9f44ac7-80c1-44dc-8384-c83781b7ee6c" />
 
-
+[Ponytown rules👀](https://github.com/harmonizingverses/PONYTOWN-RULES)
 
