@@ -25,7 +25,8 @@
 
 <details>
     
-<summary> 𝐃𐓣𝗂 </summary>
+<summary> ${{\color{#0d53bd}\normalsize{\textsf{
+    𝐃𐓣𝗂}}}}$ </summary>
 
 <p> 
 
