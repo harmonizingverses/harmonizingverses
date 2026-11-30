@@ -4,8 +4,8 @@
 [ 𝐀𝗍αᑲⱺⱺ𝗄 ^_^](https://kagaminelen.atabook.org)╶☆╶[𝐒𝗍𝗋αωρα𝗀𝖾 •_•](https://backstageortimeout.straw.page)╶☆╶[𝐄𐓣 ρ𝗋ⱺ𐓣ⱺυ𐓣𝗌](https://en.pronouns.page/@HarmonizingVerse) ╶☆╶ [𝐏ⱺ𐓣𝗒𝗍ⱺω𐓣 𝗋υᥣ𝖾𝗌👀](https://github.com/harmonizingverses/PONYTOWN-RULES)╶☆╶ [𝐏𝗋ⱺ𐓣ⱺυ𐓣𝗌 𝖼𝖼 *ˊᗜˋ*](https://pronouns.cc/@Harmonizingverses)
 
 <details>
-    <summary>    ${{\color{#626066}\normalsize{\textsf{
-    𝐁𝖿𝗒𝗂 α𐓣ᑯ 𝗂𐓣𝖿ⱺ…}}}}$ </summary>
+    <summary>    ${{\color{#0d53bd}\normalsize{\textsf{
+    𝐁𝖿𝗒𝗂 α𐓣ᑯ 𝗂𐓣𝖿ⱺ}}}}$ </summary>
     <p>
       
  ⪼ і ᥣ᥆᥎ᥱ s᥆ᥴіᥲᥣіzіᥒg ⍴ᥣᥱᥲsᥱ s᥆ᥴіᥲᥣіzᥱ һі s᥆ᥴіᥲᥣіzᥱ ⍴ᥣs і’m 𝖿ᥙᥒ і ⍴r᥆mіsᥱ
