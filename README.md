@@ -54,7 +54,8 @@
 
 <details> 
 
-<summary> 𝐓ɦ𝗂𐓣 𝗂𝖼𝖾
+<summary> ${{\color{#0d53bd}\normalsize{\textsf{
+    𝐓ɦ𝗂𐓣 𝗂𝖼𝖾}}}}$
 </summary>
 
 <p>
